@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Liquid fill inside the Erlenmeyer flask -->
+    <path
+        android:fillColor="#64DC96"
+        android:pathData="M 33 76 L 75 76 L 63 53 L 45 53 Z" />
+
+    <!-- Beaker outer frame and neck -->
+    <path
+        android:strokeWidth="3.5"
+        android:strokeColor="#DCE6FF"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 46 25 L 62 25 M 54 25 L 54 40 M 48 25 L 48 40 L 26 80 C 24 84 27 88 32 88 L 76 88 C 81 88 84 84 82 80 L 60 40 L 60 25" />
+
+    <!-- Liquid surface line -->
+    <path
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000"
+        android:pathData="M 45 53 C 49 55 59 51 63 53" />
+
+    <!-- Bubbles rising from the chemical reaction -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 48 45 A 2 2 0 1 0 48 41 A 2 2 0 1 0 48 45 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 58 38 A 1.5 1.5 0 1 0 58 35 A 1.5 1.5 0 1 0 58 38 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 51 65 A 3 3 0 1 0 51 59 A 3 3 0 1 0 51 65 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 64 68 A 2 2 0 1 0 64 64 A 2 2 0 1 0 64 68 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 40 72 A 2.5 2.5 0 1 0 40 67 A 2.5 2.5 0 1 0 40 72 Z" />
+</vector>
